@@ -1,0 +1,29 @@
+# Data (download from UNB, see README)
+data/
+Data/
+*.csv
+*.parquet
+
+# Trained models (large)
+*.joblib
+*.pkl
+
+# Packet captures
+captures/
+*.pcap
+*.pcapng
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Large media (link or GIF instead)
+*.mov
+*.mp4

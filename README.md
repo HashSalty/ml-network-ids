@@ -1,3 +1,9 @@
+## Author
+
+Hamid El Karim — B.S. Computer Science (Cybersecurity), Salisbury University
+
+This started as a course project (COSC 472, Network Security) and I'm continuing it as a personal project.
+
 # ML Network Intrusion Detection System
 
 A machine-learning intrusion detection system trained on CIC-IDS2017, tested against **live attack traffic** generated in a home lab, and hardened after it failed in the real world.
@@ -99,11 +105,3 @@ It captures traffic in ~4-second batches and prints alerts like:
 - **Same-session test data.** Lab train and test traffic came from the same capture sessions; a fully fair test would use attacks captured on a different day and setup.
 - **Packet-size reliance.** The model leans on packet-size features, which the padding evasion exploited. Future work: features that are harder to manipulate.
 - **Bot precision.** Bot traffic is designed to blend in, so it is still over-flagged.
-
-This started as a course project (COSC 472, Network Security) and I'm continuing it as a personal project.
-
----
-
-## Author
-
-Hamid El Karim — B.S. Computer Science (Cybersecurity), Salisbury University
